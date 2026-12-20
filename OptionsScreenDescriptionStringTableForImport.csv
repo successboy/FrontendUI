@@ -1,0 +1,27 @@
+﻿Key,SourceString
+WindowModeDescKey,"<Bold>Borderless:</> Application switching is allowed, window is resizable.\n\n<Bold>Full Screen:</> Application switching is allowed.\n\n<Bold>Windowed:</> Application switching is prohibited, for slightly increased runtime performance."
+ResolutionDescKey,<Bold>Native:</> Use the monitor's current resolution.\n\n<Bold>Specific resolution:</> Force the resolution to a specific pixel size for width/height.
+DisplayGammaDescKey,Adjusts the screen brightness.
+OverallQualityDescKey,"Set the overall graphics quality, changing all graphics settings to match. Increasing slows performance."
+ResolutionScaleDescKey,Set the resolution scale as a percentage of the current screen resolution. Increasing slows performance.
+GlobalIlluminationQualityDescKey,Set the global illumination (realtime bounce lighting) quality. Increasing slows performance.
+ShadowQualityDescKey,Set the shadow quality. Increasing slows performance.
+AntiAliasingQualityDescKey,Set the anti-aliasing quality (higher smooths jagged pixels around edges). Increasing slows performance.
+ViewDistanceQualityDescKey,Set the view distance quality (higher culls objects when farther from the camera). Increasing slows performance.
+TextureQualityDescKey,Set the texture quality (higher is better). Increasing slows performance.
+EffectsQualityDescKey,Set the visual effects quality (higher is better). Increasing slows performance.
+FoliageQualityDescKey,Set the foliage quality (higher is better). Increasing slows performance.
+ShadingQualityDescKey,Set the shading quality (higher is better). Increasing slows performance.
+PostProcessQualityDescKey,Set the post-processing quality (higher is better). Increasing slows performance.
+ReflectionQualityDescKey,Set the reflection quality (higher is better). Increasing slows performance.
+LandscapeQualityDescKey,Set the landscape quality (higher is better). Increasing slows performance.
+VSyncDescKey,Synchronize the display to a fixed target framerate to reduce screen tearing.
+FrameRateLimitDescKey,Limit the frame rate to a specified frames per second. 0 is unlimited. Capped when vertical sync is enabled.
+DataCollectionDescKey,<Bold>Yes:</> Enable user event tracking during gameplay. This will be sent to the developers to improve the overall experience.\n\n<Bold>No:</> Opt-out of all user data collection.
+DifficultyDescKey,Choose difficulty of the gameplay experience.\n\n<Bold>Easy:</> Focuses on the narrative experience with higher margins for error.\n\n<Bold>Regular:</> A balanced experience for players with some experience in the genre.\n\n<Bold>Hard:</> A demanding experience testing the skills of experienced players of the genre.\n\n<Bold>Insane:</> An excruciating slog designed to challenge the confidence of hardened warriors.
+OverallVolumeDescKey,Set the overall volume of the game.
+MusicVolumeDescKey,Set the music volume of the game.
+EffectsVolumeDescKey,Set the effects volume of the game.
+BackgroundAudioDescKey,Toggle background audio to play alongside the main audio track.
+HDRAudioDescKey,Toggle HDR audio for enhanced sound on supported systems.
+TestSettingDescKey,This is a test setting which should be replaced in the future.
